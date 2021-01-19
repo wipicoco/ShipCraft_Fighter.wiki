@@ -1,0 +1,1 @@
+Welcome to the ShipCraft_Fighter wiki!
